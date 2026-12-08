@@ -1,1 +1,1 @@
-[lastest=v3.0.6]
+[lastest=v3.0.7]
